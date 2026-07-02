@@ -1,5 +1,5 @@
 # 💫 About Me:
-Turning ideas into code  <br>Learning AI  Driven Devops, building useful stuff  <br>Trying to get 1% better every day
+Turning ideas into code  <br>Learning AI Driven Devops  <br>Trying to get 1% better every day
 
 
 ## 🌐 Socials:
